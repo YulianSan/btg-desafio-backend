@@ -1,0 +1,32 @@
+services:
+  dev:
+    image: "rust:1.90"
+    working_dir: /app
+    volumes:
+      - ./src:/app/src
+      - ./Cargo.toml:/app/Cargo.toml
+    command: cargo run
+    ports:
+      - 8080:8080
+    networks:
+      - back-end 
+  db:
+    image: mongo
+    ports:
+      - 27017:27017
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=root
+      - MONGO_INITDB_ROOT_PASSWORD=123
+    networks:
+      - back-end
+
+  rabbitmq:
+    image: rabbitmq:4.2.0-management
+    ports:
+      - 15672:15672
+      - 5672:5672
+    networks:
+      - back-end
+
+networks:
+  back-end:
