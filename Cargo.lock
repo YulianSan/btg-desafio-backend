@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "btg-pactual-desafio-backend"
+name = "orders-consumer"
 version = "0.1.0"

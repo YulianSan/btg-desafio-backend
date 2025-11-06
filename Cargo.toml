@@ -1,6 +1,5 @@
-[package]
-name = "btg-pactual-desafio-backend"
-version = "0.1.0"
-edition = "2024"
+[workspace]
+members = ["orders-consumer"]
+resolver = "2"
 
-[dependencies]
+[workspace.dependencies]
