@@ -3,3 +3,4 @@ members = ["orders-consumer"]
 resolver = "2"
 
 [workspace.dependencies]
+tokio = "1.48.0"

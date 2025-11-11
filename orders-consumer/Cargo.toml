@@ -4,3 +4,5 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+rabbitmq-stream-client = "0.9.0"
+tokio.workspace = true
